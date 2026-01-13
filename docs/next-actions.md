@@ -1,0 +1,10 @@
+- packagelist page : show a loader till /read is in progress, even for the after migration request, so we don't show old data
+- move toast on upper/top
+- create new : for new package don't show packageid as new, Also add dropdown for data MOdal
+- add notes should be on top actions only and it should handle success and error correctly, remove from documention tab
+- for logs put date in first column and remove nos and remove the search, also remove reset, columns, and export button
+- for comparision report show the inner tabs in the left sidbar near title, just a dropdown to select a view
+- inside related Release tab : release name should be clickable and open release details page
+- create snapshot -> step 2 -> lookup icon (teliscope) ->add search in columns of Lookup Helpers
+- check share access why it is not working
+- if write call fails in archive then error happen, also status badge is not updatting
